@@ -1,3 +1,4 @@
+//适用安卓4老电视的tvbox
 {
   "spider": "./jars/XBPQ.jar",
   "lives": [

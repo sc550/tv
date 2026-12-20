@@ -3,9 +3,9 @@
   "spider": "./jars/XBPQ.jar",
   "lives": [
 	  {
-            "name": "江西电信",
+            "name": "live",
             "type": 0,
-            "url": "./live/jxdx.txt",
+            "url": "https://tvtxt.112177.xyz/",
             "epg": "https://tv.mxdyeah.top/epgphp/index.php"              
         }          
 	],

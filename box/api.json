@@ -6,7 +6,7 @@
 	  	  {
             "name": "电视直播",
             "type": 0,
-            "url": "./lives/live.txt",
+            "url": "./live/live.txt",
             "epg": "http://192.168.31.11:7000/index.php"              
         }
 	],

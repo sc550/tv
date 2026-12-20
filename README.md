@@ -13,7 +13,7 @@
 
 | 文件夹 | 文件名称 | 适用介绍 |链接|
 |------|------|------|------|
-| box | api.json |安卓5及以上适用 |https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/box/api.json |
+| box | api.json |tvbox源、OK、easybox通用 |https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/box/api.json |
 | ku9| ku9-jxdx|酷9专用，以江西电信直播源为主整合直播源| https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/ku9/ku9-jxdx.txt |
 |lives直播源|jxdx.txt|江西电信直播源|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/jxdx.txt|
 |lives直播源|jxyd.txt|江西移动直播源|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/jxyd.txt|

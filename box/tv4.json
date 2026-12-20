@@ -6,14 +6,9 @@
 	  {
             "name": "江西电信",
             "type": 0,
-            "url": "./lives/jxdx.txt",
+            "url": "./live/jxdx.txt",
             "epg": "https://tv.mxdyeah.top/epgphp/index.php"              
-        },
-	  	  {
-            "name": "PHPTV",
-            "type": 0,
-            "url": "./lives/phptv.txt",
-            "epg": "https://tv.mxdyeah.top/epgphp/index.php"              
+        }          
         }
 	],
 	"sites": [

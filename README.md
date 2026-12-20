@@ -11,4 +11,14 @@
 |------|------|------|------|
 | box | api.json |适用安卓5及以上tvbox、OK等 |https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/box/api.json |
 |ku9 | ku9-jxdx.txt|以江西电信直播源为主整合直播源，酷9直播源(已增加二级菜单，其他直播壳使用lives内直播源)| https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/ku9/ku9-jxdx.txt |
-|lives|jxdx.txt|江西电信|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/jxdx.txt
+|lives|jxdx.txt|江西电信直播源|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/jxdx.txt|
+|lives|jxyd.txt|江西移动直播源|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/jxyd.txt|
+|lives|wlzb.txt|虎牙/YY轮播等直播源|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/wlzb.txt|
+|lives|chunwan.txt|历年春晚直播源|https://gh-proxy.org/https://github.com/sc550/tv/raw/refs/heads/main/lives/chunwan.txt|
+
+
+
+**github网络加速（如失效可自行替换链接）**
+https://gh-proxy.org/  
+https://gh-proxy.com/
+

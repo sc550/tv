@@ -11,14 +11,14 @@
 	],
 	"sites": [
         {
-      "key": "永乐影视",
-      "name": "永乐🔹影视",
+      "key": "农民影视",
+      "name": "农民影视",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./libs/永乐影视.json"
+      "ext": "./libs/农民影视.json"
     }		
     ]
 }

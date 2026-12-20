@@ -1,6 +1,6 @@
 //适用安卓4老电视的tvbox
 {
-  "spider": "./jars/spider.jar",
+//  "spider": "./jars/spider.jar",
   "lives": [
 	  {
             "name": "live",
@@ -15,6 +15,7 @@
       "name": "农民影视",
       "type": 3,
       "api": "csp_XYQHiker",
+	  "jar": "./jars/xyq.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,

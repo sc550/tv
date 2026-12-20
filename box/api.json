@@ -5,7 +5,7 @@
             "name": "电视直播",
             "type": 0,
             "url": "https://tvtxt.112177.xyz/",
-            "epg": "https://gitee.com/taksssss/tv/raw/main/epg/erw.xml.gz"              
+            "epg": "http://cdn.1678520.xyz/epg/?ch={name}&date={date}"              
         }
 	],
 	"sites": [

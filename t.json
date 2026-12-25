@@ -1,0 +1,44 @@
+{
+  "sites": [
+    {
+      "key": "jinying_m3u8",
+      "name": "金鹰资源(M3U8)",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "内地剧",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "动漫",
+        "综艺",
+        "短剧"
+      ]
+    },
+    {
+      "key": "jinying_yun",
+      "name": "金鹰资源(云播)",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "内地剧",
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "动漫",
+        "综艺",
+        "短剧"
+      ]
+    }
+  ]
+}

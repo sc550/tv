@@ -1,0 +1,14 @@
+{
+  "sites": [
+    {
+      "key": "jinying_easybox",
+      "name": "金鹰资源（二级分类适配）",
+      "type": 3,
+      "api": "./jinying.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 20
+    }
+  ]
+}

@@ -1,43 +1,14 @@
 {
   "sites": [
     {
-      "key": "jinying_m3u8",
+      "key": "jinying_js",
       "name": "金鹰资源",
-      "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json",
+      "type": 3,
+      "api": "csp_Drpy",
+      "ext": "./jinying.js",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "动作片",
-        "爱情片",
-        "喜剧片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "记录片",
-        "动画片",
-        "内地剧",
-        "欧美剧",
-        "香港剧",
-        "韩剧",
-        "马泰剧",
-        "台湾剧",
-        "大陆综艺",
-        "日韩综艺",
-        "港台综艺",
-        "欧美综艺",
-        "中国动漫",
-        "欧美动漫",
-        "古装仙侠",
-        "现代都市",
-        "穿越年代",
-        "言情总裁",
-        "重生民国",
-        "反转爽剧",
-        "脑洞悬疑"
-      ]
+      "filterable": 1
     }
   ]
 }

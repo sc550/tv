@@ -3,35 +3,50 @@
     "wallpaper": "",
     "sites": [
         {
-            "key": "少儿教育",
-            "name": "📚少儿┃教育",
+            "key": "配置中心",
+            "name": "配置 • 中心",
             "type": 3,
-            "api": "csp_BiliGuard",
+            "api": "csp_Config",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
             "style": {
                 "type": "rect",
-                "ratio": 1.597
-            },
+                "ratio": 1.618
+            }
+        },
+                {
+            "key": "少儿教育",
+            "name": "少儿 • 教育",
+            "type": 3,
+            "api": "csp_Bili",
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
             "ext": {
-                "json": "https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt"
+                "json": "https://pizazz.us.ci/education/json/SEJY.json",
+                "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+            },
+            "style": {
+                "type": "rect",
+                "ratio": 1.618
             }
         },
         {
             "key": "小学课堂",
-            "name": "📚小学┃课堂",
+            "name": "小学 • 课堂",
             "type": 3,
-            "api": "csp_BiliGuard",
-            "style": {
-                "type": "rect",
-                "ratio": 1.597
-            },
+            "api": "csp_Bili",
             "searchable": 0,
             "quickSearch": 0,
             "changeable": 0,
             "ext": {
-                "json": "https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt"
+                "json": "https://pizazz.us.ci/education/json/XXKT.json",
+                "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
+            },
+            "style": {
+                "type": "rect",
+                "ratio": 1.618
             }
         }
       ]

@@ -1,20 +1,6 @@
 {
     "spider": "./jars/xs.jar",
-    "wallpaper": "",
     "sites": [
-        {
-            "key": "配置中心",
-            "name": "配置 • 中心",
-            "type": 3,
-            "api": "csp_Config",
-            "searchable": 0,
-            "changeable": 0,
-            "indexs": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.618
-            }
-        },
                 {
             "key": "少儿教育",
             "name": "少儿 • 教育",
@@ -24,7 +10,7 @@
             "quickSearch": 0,
             "changeable": 0,
             "ext": {
-                "json": "https://pizazz.us.ci/education/json/SEJY.json",
+                "json": "./libs/sejy.json",
                 "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
             },
             "style": {
@@ -41,9 +27,22 @@
             "quickSearch": 0,
             "changeable": 0,
             "ext": {
-                "json": "https://pizazz.us.ci/education/json/XXKT.json",
+                "json": "./libs/xxkt.json",
                 "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
             },
+            "style": {
+                "type": "rect",
+                "ratio": 1.618
+            }
+        },
+        {
+            "key": "配置中心",
+            "name": "配置 • 中心(勿动)",
+            "type": 3,
+            "api": "csp_Config",
+            "searchable": 0,
+            "changeable": 0,
+            "indexs": 0,
             "style": {
                 "type": "rect",
                 "ratio": 1.618

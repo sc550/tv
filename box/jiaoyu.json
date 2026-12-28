@@ -1,5 +1,5 @@
 {
-    "spider": "./jars/jiaoyu.jar",
+    "spider": "./jars/xs.jar",
     "sites": [
                 {
             "key": "少儿教育",

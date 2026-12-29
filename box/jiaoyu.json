@@ -1,5 +1,5 @@
 {
-    "spider": "./jars/xs.jar",
+    "spider": "./jars/fty.jar",
     "sites": [
                 {
             "key": "少儿教育",

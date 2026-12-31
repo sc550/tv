@@ -2,16 +2,6 @@
     "spider": "./jars/jy20261231.jar",
     "sites": [
         {
-            "key": "哔哩哔哩",
-            "name": "🅱️哔哩合集",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/bili.json"
-        },
-        {
             "key": "益智",
             "name": "🌏益智┃动画",
             "type": 3,

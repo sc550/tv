@@ -12,49 +12,6 @@
             "ext": "https://z.qiqiv.cn/222/json/bili.json"
         },
         {
-            "key": "csp_XYQHiker_兔小贝",
-            "name": "🐰兔小贝",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/兔小贝.json",
-            "jar": "https://z.qiqiv.cn/222/jars/csp_XYQHiker_兔小贝.jar"
-        },
-        {
-            "key": "csp_XYQHiker_兔小贝2",
-            "name": "🐰兔小贝2",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/兔小贝2.json",
-            "jar": "https://z.qiqiv.cn/222/jars/csp_XYQHiker_兔小贝.jar"
-        },
-        {
-            "key": "csp_XYQHiker_童趣",
-            "name": "🍭童趣",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/播视童趣.json",
-            "jar": "https://z.qiqiv.cn/222/jars/csp_XYQHiker_兔小贝.jar"
-        },
-        {
-            "key": "幼儿启蒙",
-            "name": "🌏幼儿启蒙",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/幼儿启蒙.json"
-        },
-        {
             "key": "益智",
             "name": "🌏益智┃动画",
             "type": 3,

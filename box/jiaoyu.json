@@ -1,5 +1,5 @@
 {
-    "spider": "https://z.qiqiv.cn/222/spider.jar",
+    "spider": "./jars/jy20261231.jar",
     "sites": [
         {
             "key": "哔哩哔哩",

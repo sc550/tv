@@ -109,7 +109,7 @@
             "searchable": 0,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/哔哩哔哩小学.json"
+            "ext": "./libs/哔哩哔哩小学.json"
         },
         {
             "key": "初中",

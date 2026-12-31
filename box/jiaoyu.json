@@ -9,7 +9,7 @@
             "searchable": 0,
             "quickSearch": 0,
             "filterable": 0,
-            "ext": "https://z.qiqiv.cn/222/json/益智动画.json"
+            "ext": "./libs/益智动画.json"
         },
         {
             "key": "幼小衔接",

@@ -12,66 +12,6 @@
             "ext": "./libs/益智动画.json"
         },
         {
-            "key": "幼小衔接",
-            "name": "🌏幼小衔接",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/幼小衔接.json"
-        },
-        {
-            "key": "小灯塔",
-            "name": "🌏小灯塔",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/小灯塔百科.json"
-        },
-        {
-            "key": "小灯塔科学",
-            "name": "🌏小灯塔科学",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/小灯塔科学.json"
-        },
-        {
-            "key": "小灯塔地理",
-            "name": "🌏小灯塔地理",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/小灯塔地理.json"
-        },
-        {
-            "key": "小灯塔国学",
-            "name": "🌏小灯塔国学",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/小灯塔国学.json"
-        },
-        {
-            "key": "小灯塔人文",
-            "name": "🌏小灯塔人文",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://z.qiqiv.cn/222/json/小灯塔人文.json"
-        },
-        {
             "key": "儿童拼音",
             "name": "🌏儿童拼音",
             "type": 3,
@@ -191,16 +131,6 @@
             "quickSearch": 1,
             "filterable": 1,
             "ext": "https://z.qiqiv.cn/222/json/哔哩哔哩高中.json"
-        },
-        {
-            "key": "ysjd",
-            "name": "🅱️央视┃经典",
-            "type": 3,
-            "api": "csp_Bili",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://z.qiqiv.cn/222/json/央视经典.json"
         }
     ]
 }
